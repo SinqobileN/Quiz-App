@@ -1,0 +1,96 @@
+/* Global */
+body{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg,#fff, #004d00,#ffcc00,#d02e0a,#000366,#0b0900);
+  background-size: 400% 400% ;
+  animation: gradientShift 12s ease infinite;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 30px;
+}
+@keyframes gradientShift {
+  0%{background-position:0% 50% ;}
+  50%{background-position:100% 50% ;}
+   100%{background-position:0% 50% ;}
+}
+main{
+  max-width: 600px;
+  margin:auto;
+  background: rgba(0,0,0.4);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0.5);
+}
+
+/* Text Elements */
+h1{
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+footer{
+  margin-top: 25px;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+/* Game Area */
+.charade-box{
+  font-size: 1.6em;
+  margin: 25px 0;
+  padding: 25px;
+  background: rgb(9, 1, 50);
+  border-radius: 12px;
+  min-height: 100px;
+  box-shadow: 0 4px 12px rgb(81, 15, 250);
+}
+/* Buttons */
+button{
+  padding: 12px 28px;
+  margin: 10px;
+  font-size: 1em;
+  background-color: #430701;
+  color: #ccc;
+  border: none;
+  border-radius: 10px;
+  cursor: grabbing;
+  transition: 0.2s ease,background-color 0.3s ease;
+}
+button:hover{
+  background-color: #bf2416;
+  transform: scale(1.05);
+}
+button.secondary{
+  background-color: #430701;
+  color: #ccc;
+}
+button.secondary:hover{
+  background-color: #e6e6e6;
+}
+/* Status Display */
+.status{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  font-size: 1.1em;
+}
+/* Animations */
+.animate{
+  animation: bouncePop 0.8s cubic-bezier(0.28,0.84,0.42,1);
+}
+@keyframes bouncePop {
+  0%{opacity:0; transform: scale(0.5) translateY(50px);}
+  60%{opacity:1; transform: scale(1.2) translateY(-20px);}
+  80%{transform: scale(0.9) translateY(5px);}
+  100%{transform: scale(1) translateY(0px);}
+}
+/* Responsiveness */
+@media(max-width:600px){
+  main{padding: 20px;}
+  h1{font-size: 1.8em;}
+  .charade-box{font-size: 1.2em;padding: 15px;}
+  .status{flex-direction: column;gap: 10px;}
+  button{width: 100%;}
+}
+
+
